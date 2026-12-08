@@ -469,7 +469,7 @@ A collection of awesome things.
 - [eugene1g/agent-safehouse](https://github.com/eugene1g/agent-safehouse) - Sandbox your local AI agents so they can read/write only what they need
 - [obra/superpowers](https://github.com/obra/superpowers) - An agentic skills framework & software development methodology that works.
 - [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) - 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.
-- [sebastienrousseau/dotfiles](https://github.com/sebastienrousseau/dotfiles) - Cross-platform developer workstation control plane powered by chezmoi — adaptive terminal themes, AI CLI workflows, read-only MCP, WASM attestations, encrypted secrets, and SLSA-verified releases.
+- [sebastienrousseau/dotfiles](https://github.com/sebastienrousseau/dotfiles) - Chezmoi-managed dotfiles and sub-100ms dot CLI for macOS, Linux, WSL, NixOS, and Windows PowerShell 7.5+: one configuration across Bash, Zsh, Fish, and Nushell with 114 adaptive themes, encrypted secrets (age, Keychain, pass), AI coding agent routing and MCP, SSH fleet apply, and Sigstore + SLSA-attested releases.
 - [tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps) - An awesome & curated list of best LLMOps tools for developers
 
 ## Svelte
