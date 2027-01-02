@@ -127,6 +127,7 @@ A collection of awesome things.
 
 - [elixir-lang/elixir](https://github.com/elixir-lang/elixir) - Simple from zero to scale
 - [phoenixframework/phoenix](https://github.com/phoenixframework/phoenix) - Peace of mind from prototype to production
+- [vxpipe/vxpipe](https://github.com/vxpipe/vxpipe) - Self-hostable voice agents platform. Opensource.
 
 ## Go
 
